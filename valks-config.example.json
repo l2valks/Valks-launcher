@@ -1,0 +1,9 @@
+{
+  "payloadUrl": "https://YOUR-SERVER/valks-launcher-payload.zip",
+  "siteUrl": "https://YOUR-SERVER/",
+  "clientDownloadApi": "",
+  "proxyLoginHost": "",
+  "proxyLoginPort": 2106,
+  "proxyGameHost": "",
+  "proxyGamePort": 7777
+}
